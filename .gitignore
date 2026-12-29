@@ -1,0 +1,13 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
