@@ -87,7 +87,7 @@ Note: Additional operations are intended for integer data types.
 ## Project Structure
 
 ```text
-Genralised_Data_Structure_Library/
+Generalized-Data-Structure-Library/
 │
 ├── LinkedList/
 │   ├── SinglyLinearLL.h
